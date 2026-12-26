@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>First of January</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap');
+:root{--bg:#e6ebf0;--ink:#1d2b44;--red:#c8372d;--card:#fff}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 'Bricolage Grotesque',system-ui,sans-serif;text-align:center}
+main{max-width:560px;margin:auto;padding:24px 18px 60px}
+h1{font-size:clamp(32px,9vw,52px);line-height:1.05;margin:32px 0 12px;overflow-wrap:anywhere}
+a{color:inherit}
+input,textarea,select{width:100%;margin:6px 0;padding:14px;border:2px solid #cbd3dd;border-radius:14px;font:inherit;background:var(--card);color:var(--ink)}
+button{margin:8px 4px;padding:14px 26px;border:0;border-radius:99px;background:var(--red);color:#fff;font:800 16px 'Bricolage Grotesque',system-ui,sans-serif;cursor:pointer}
+button.link{background:none;color:var(--ink);text-decoration:underline}
+button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+dialog{width:min(440px,94vw);border:0;border-radius:24px;padding:24px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#1d2b44aa}
+.code{font-size:24px;font-weight:800;letter-spacing:.08em;background:var(--card);padding:10px;border-radius:12px;overflow-wrap:anywhere}
+#access,.warn{color:var(--red)}
+.warn{font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:14px;margin:28px 0}
+.env{aspect-ratio:3/2;border-radius:8px;position:relative;background-color:var(--c,#c8372d);box-shadow:0 6px 14px #1d2b4430;overflow:hidden}
+.env::before{content:"";position:absolute;inset:0 0 40%;background:#0002;clip-path:polygon(0 0,100% 0,50% 100%)}
+.env.wood{background-image:repeating-linear-gradient(95deg,#0000 0 9px,#0002 9px 12px)}
+.env.festive{background-image:radial-gradient(#fff9 2px,#0000 3px);background-size:22px 22px}
+#preview{width:200px;margin:8px auto}
+.letter{background:var(--card);border-top:10px solid var(--c);border-radius:14px;padding:18px;margin:14px 0;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}
+.letter img{max-width:100%;border-radius:10px}
+.mb{position:relative;width:240px;height:260px;margin:24px auto}
+.post{position:absolute;left:105px;bottom:0;width:30px;height:100px;background:#6b4a36}
+.pbox{position:absolute;left:12px;top:20px;width:200px;height:155px;border-radius:100px 100px 14px 14px;background:linear-gradient(110deg,#e0564a,#a3241c);box-shadow:18px -9px 0 #7d1b15,0 22px 28px #0004}
+.slot{position:absolute;left:50px;right:50px;top:70px;height:10px;border-radius:9px;background:#3a1210}
+.flag{position:absolute;right:0;top:35px;width:34px;height:24px;background:#f2b632;border-left:6px solid #1d2b44}
+.hole{position:absolute;inset:16px;border-radius:84px 84px 8px 8px;background:#3a1210;display:flex;flex-wrap:wrap-reverse;align-content:flex-start;justify-content:center;gap:4px;padding:8px;overflow:hidden}
+.hole .env{width:46px;height:31px}
+.door{position:absolute;left:12px;top:174px;width:200px;height:40px;border-radius:0 0 50px 50px;background:#c8372d;box-shadow:inset 0 6px #7d1b15}
+a.btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--red);color:#fff;text-decoration:none;font-weight:800}
+.ec{margin:10px auto;width:100%;max-width:300px}
+.ec .env{width:200px;margin:auto;cursor:pointer}
+.ec .env::after{content:"";position:absolute;left:calc(50% - 14px);top:48%;width:28px;height:28px;border-radius:50%;background:#9b1218;border:3px solid #c42a30}
+.note{max-height:0;overflow:hidden;opacity:0;transform:translateY(50px);transition:.5s;background:#fff;color:var(--ink);border-radius:12px;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;padding:0 16px}
+.note img{max-width:100%;border-radius:8px}
+.ec.open .note{max-height:320px;overflow:auto;opacity:1;transform:none;padding:14px 16px;margin-bottom:8px}
+.ec.open .env::before{opacity:.3}
+.ec>button{display:none}.ec.open>button{display:inline-block}
+#preview{width:100%!important}
+@media(prefers-reduced-motion:reduce){.note{transition:none}}
+</style></head><body><main><noscript>Please turn on JavaScript.</noscript>
+<a href="index.html">Home</a><br><svg viewBox="0 0 400 390" role="img" aria-label="Open red mailbox with letters" style="width:100%;max-width:340px"><defs><linearGradient id="r" x2="0" y2="1"><stop stop-color="#ff4a45"/><stop offset="1" stop-color="#c90f16"/></linearGradient></defs><rect x="250" y="260" width="36" height="130" fill="#777"/><path d="M150 80H305Q375 80 375 155V265H205V150Z" fill="url(#r)"/><path d="M305 80Q340 95 340 150V265" fill="none" stroke="#a50d12" stroke-width="5"/><path d="M88 270V150C88 55 212 55 212 150V270Z" fill="#7a0b0f" stroke="#e8222a" stroke-width="11"/><g id="m0"><rect x="50" y="122" width="108" height="112" rx="4" fill="#c9a66b" stroke="#0003"/><path d="M54 127H154" stroke="#d33" stroke-width="8" stroke-dasharray="12 24"/><path d="M72 127H154" stroke="#36c" stroke-width="8" stroke-dasharray="12 24"/><path d="M50 134L104 184L158 134" fill="none" stroke="#0003" stroke-width="2"/></g><g id="m1"><rect x="74" y="136" width="108" height="112" rx="4" fill="#f7f5f0" stroke="#0003"/><path d="M78 141H178" stroke="#d33" stroke-width="8" stroke-dasharray="12 24"/><path d="M96 141H178" stroke="#36c" stroke-width="8" stroke-dasharray="12 24"/><path d="M74 148L128 198L182 148" fill="none" stroke="#0003" stroke-width="2"/></g><g id="m2"><rect x="100" y="150" width="108" height="112" rx="4" fill="#d6b67e" stroke="#0003"/><path d="M104 155H204" stroke="#d33" stroke-width="8" stroke-dasharray="12 24"/><path d="M122 155H204" stroke="#36c" stroke-width="8" stroke-dasharray="12 24"/><path d="M100 162L154 212L208 162" fill="none" stroke="#0003" stroke-width="2"/></g><circle cx="182" cy="212" r="15" fill="#9b1218" stroke="#c42a30" stroke-width="4"/><path d="M88 270H212L140 335C90 370 20 345 40 312Z" fill="#c9ccd0" stroke="#e8222a" stroke-width="11" stroke-linejoin="round"/><rect x="238" y="28" width="13" height="150" rx="6" fill="#d8151c"/><path d="M240 28H290Q292 55 270 58L250 72Z" fill="#e8222a"/><circle cx="245" cy="165" r="10" fill="#ddd" stroke="#888" stroke-width="3"/></svg><h1>Get your mailbox</h1>
+<input id="name" maxlength="50" placeholder="Your name" aria-label="Your name"><button id="create">Create my mailbox</button><p id="status" role="status"></p>
+<dialog id="done"><h2>Save your codes</h2><p>Mail code</p><div class="code" id="slug"></div><p>Access code (secret, shown only once)</p><div class="code" id="access"></div>
+<p class="warn">Keep it safe: if you lose your access code, it can’t be recovered.</p>
+<p>Your link to share</p><input id="link" readonly aria-label="Your link">
+<button id="save">Save to gallery</button><button id="both">Copy codes</button><button id="copy">Copy link</button><p><a id="go">Go to my mailbox</a></p></dialog></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script>
+// Replace these with your Supabase Project URL and Publishable key.
+window.SUPABASE_URL = "https://sdeyanxxqceziuxdsdty.supabase.co";
+window.SUPABASE_PUBLISHABLE_KEY = "sb_publishable_AIrNjjVLTQDPBxbgIj1q_Q_pQ1_pD_x";
+</script>
+<script>
+const $=i=>document.getElementById(i);
+const sb=supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+const rpc=async(f,a)=>{const{data,error}=await sb.rpc(f,a);if(error)throw error;return data};
+const UNLOCK=Date.parse("2027-01-01T00:00:00+02:00");
+$("create").onclick=async()=>{const n=$("name").value.trim();if(!n)return $("status").textContent="Enter your name.";
+$("create").disabled=true;$("status").textContent="Creating…";try{const r=await rpc("create_box",{p_name:n});
+$("access").textContent=r.code;$("slug").textContent=r.slug;$("link").value=$("go").href=new URL("mailbox.html?box="+r.slug,location.href).href;$("done").showModal();$("status").textContent="";
+}catch(e){$("status").textContent=e.message}$("create").disabled=false};
+$("copy").onclick=()=>navigator.clipboard.writeText($("link").value).then(()=>$("copy").textContent="Copied",()=>$("link").select());
+const text=()=>"Mail code: "+$("slug").textContent+"\nAccess code (secret): "+$("access").textContent;
+$("both").onclick=()=>navigator.clipboard.writeText(text()).then(()=>$("both").textContent="Copied",()=>$("both").textContent="Copy failed");
+$("save").onclick=()=>{const c=document.createElement("canvas");c.width=900;c.height=500;const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,900,500);g.fillStyle="#1d2b44";g.textAlign="center";g.font="bold 40px sans-serif";
+["My New Year mailbox","Mail code: "+$("slug").textContent,"Access code (secret):",$("access").textContent].forEach((t,i)=>{g.fillStyle=i===3?"#c8372d":"#1d2b44";g.fillText(t,450,80+i*90)});g.fillStyle="#1d2b44";g.font="bold 22px sans-serif";g.fillText($("link").value,450,450,860);
+c.toBlob(async b=>{const f=new File([b],"mailbox-codes.png",{type:"image/png"});
+if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}return}
+const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=f.name;a.click()})};
+</script></body></html>
